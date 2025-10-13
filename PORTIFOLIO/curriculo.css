@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    margin: auto;
+    background-color: black;
+    color: white;
+}
+
+header{
+    text-align: center;
+    margin: auto;
+    width: auto;
+    background-color: black;
+    color: white;
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px black
+}
+
+h1{
+    font-size: 60px;
+    margin-bottom: auto;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+    font-family: 'times new roman', 'Times New Roman', Times, serif;
+}
+
+nav{
+    text-decoration: none;
+    margin: auto;
+    background-color: white;
+    font-size: x-large;
+    bottom: 0;
+    padding: 12px 28px;
+    background-color: rgb(0, 0, 0);
+    box-sizing: border-box;
+    box-shadow: 0 0 10px black;
+
+}
+
+nav a {
+    background-color: rgb(0, 0, 0);
+  color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: 2px solid #ffffff;
+  transition: 0.3s;
+  text-decoration: none;
+  bottom: 2px;
+}
+
+nav a:hover {
+    background-color: white;
+    color: black;
+    border: 2px solid black;
+}
+
+main{
+    margin: auto;
+    background-color: black;
+    color: white;
+    text-align: justify;
+    margin: 50px;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+
+
+}
+
+main h2{
+    margin: auto;
+    padding: 30px;
+    text-align: center;
+    border-bottom: 2px solid white;
+    width: 300px;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+
+main p{
+    margin: auto;
+    padding: 0 0 10px 0;
+    font-size: larger;
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 200%;
+}
+
